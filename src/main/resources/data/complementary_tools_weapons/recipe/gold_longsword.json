@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    " # ",
+    " X "
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:gold_ingot"
+    },
+    "X": {
+      "item": "minecraft:golden_sword"
+    }
+  },
+  "result": {
+    "id": "complementary_tools_weapons:gold_longsword",
+    "count": 1
+  }
+}

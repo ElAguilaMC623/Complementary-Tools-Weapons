@@ -1,0 +1,41 @@
+{
+  "item.complementary_tools_weapons.stone_longsword": "Stone Longsword",
+  "item.complementary_tools_weapons.iron_longsword": "Iron Longsword",
+  "item.complementary_tools_weapons.gold_longsword": "Gold Longsword",
+  "item.complementary_tools_weapons.diamond_longsword": "Diamond Longsword",
+  "item.complementary_tools_weapons.netherite_longsword": "Netherite Longsword",
+
+  "item.complementary_tools_weapons.stone_greatsword": "Stone Greatsword",
+  "item.complementary_tools_weapons.iron_greatsword": "Iron Greatsword",
+  "item.complementary_tools_weapons.gold_greatsword": "Gold Greatsword",
+  "item.complementary_tools_weapons.diamond_greatsword": "Diamond Greatsword",
+  "item.complementary_tools_weapons.netherite_greatsword": "Netherite Greatsword",
+
+  "item.complementary_tools_weapons.stone_hammer": "Stone Hammer",
+  "item.complementary_tools_weapons.iron_hammer": "Iron Hammer",
+  "item.complementary_tools_weapons.gold_hammer": "Gold Hammer",
+  "item.complementary_tools_weapons.diamond_hammer": "Diamond Hammer",
+  "item.complementary_tools_weapons.netherite_hammer": "Netherite Hammer",
+
+  "item.complementary_tools_weapons.stone_battleaxe": "Stone Battleaxe",
+  "item.complementary_tools_weapons.iron_battleaxe": "Iron Battleaxe",
+  "item.complementary_tools_weapons.gold_battleaxe": "Gold Battleaxe",
+  "item.complementary_tools_weapons.diamond_battleaxe": "Diamond Battleaxe",
+  "item.complementary_tools_weapons.netherite_battleaxe": "Netherite Battleaxe",
+
+  "item.complementary_tools_weapons.stone_halberd": "Stone Halberd",
+  "item.complementary_tools_weapons.iron_halberd": "Iron Halberd",
+  "item.complementary_tools_weapons.gold_halberd": "Gold Halberd",
+  "item.complementary_tools_weapons.diamond_halberd": "Diamond Halberd",
+  "item.complementary_tools_weapons.netherite_halberd": "Netherite Halberd",
+
+  "creativetab.complementary_tools_weapons.complementary_tools_and_weapons_tab": "Complementary Tools and Weapons",
+
+  "complementary_tools_weapons.configuration.title": "Complementary Tools and Weapons Configs",
+  "complementary_tools_weapons.configuration.section.complementary_tools_weapons.common.toml": "Complementary Tools and Weapons Configs",
+  "complementary_tools_weapons.configuration.section.complementary_tools_weapons.common.toml.title": "Complementary Tools and Weapons Configs",
+  "complementary_tools_weapons.configuration.items": "Item List",
+  "complementary_tools_weapons.configuration.logDirtBlock": "Log Dirt Block",
+  "complementary_tools_weapons.configuration.magicNumberIntroduction": "Magic Number Text",
+  "complementary_tools_weapons.configuration.magicNumber": "Magic Number"
+}

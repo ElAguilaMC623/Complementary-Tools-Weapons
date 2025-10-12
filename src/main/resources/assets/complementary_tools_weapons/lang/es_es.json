@@ -1,0 +1,41 @@
+{
+  "item.complementary_tools_weapons.stone_longsword": "Espada Larga de Piedra",
+  "item.complementary_tools_weapons.iron_longsword": "Espada Larga de Hierro",
+  "item.complementary_tools_weapons.gold_longsword": "Espada Larga de Oro",
+  "item.complementary_tools_weapons.diamond_longsword": "Espada Larga de Diamante",
+  "item.complementary_tools_weapons.netherite_longsword": "Espada Larga de Netherita",
+
+  "item.complementary_tools_weapons.stone_greatsword": "Gran Espada de Piedra",
+  "item.complementary_tools_weapons.iron_greatsword": "Gran Espada de Hierro",
+  "item.complementary_tools_weapons.gold_greatsword": "Gran Espada de Oro",
+  "item.complementary_tools_weapons.diamond_greatsword": "Gran Espada de Diamante",
+  "item.complementary_tools_weapons.netherite_greatsword": "Gran Espada de Netherita",
+
+  "item.complementary_tools_weapons.stone_hammer": "Martillo de Piedra",
+  "item.complementary_tools_weapons.iron_hammer": "Martillo de Hierro",
+  "item.complementary_tools_weapons.gold_hammer": "Martillo de Oro",
+  "item.complementary_tools_weapons.diamond_hammer": "Martillo de Diamante",
+  "item.complementary_tools_weapons.netherite_hammer": "Martillo de Netherita",
+
+  "item.complementary_tools_weapons.stone_battleaxe": "Hacha de Combate de Piedra",
+  "item.complementary_tools_weapons.iron_battleaxe": "Hacha de Combate de Hierro",
+  "item.complementary_tools_weapons.gold_battleaxe": "Hacha de Combate de Oro",
+  "item.complementary_tools_weapons.diamond_battleaxe": "Hacha de Combate de Diamante",
+  "item.complementary_tools_weapons.netherite_battleaxe": "Hacha de Combate de Netherita",
+
+  "item.complementary_tools_weapons.stone_halberd": "Alabarda de Piedra",
+  "item.complementary_tools_weapons.iron_halberd": "Alabarda de Hierro",
+  "item.complementary_tools_weapons.gold_halberd": "Alabarda de Oro",
+  "item.complementary_tools_weapons.diamond_halberd": "Alabarda de Diamante",
+  "item.complementary_tools_weapons.netherite_halberd": "Alabarda de Netherita",
+
+  "creativetab.complementary_tools_weapons.complementary_tools_and_weapons_tab": "Complementary Tools and Weapons",
+
+  "complementary_tools_weapons.configuration.title": "Complementary Tools and Weapons Configuración",
+  "complementary_tools_weapons.configuration.section.complementary_tools_weapons.common.toml": "Complementary Tools and Weapons Configuración",
+  "complementary_tools_weapons.configuration.section.complementary_tools_weapons.common.toml.title": "Complementary Tools and Weapons",
+  "complementary_tools_weapons.configuration.items": "Item List",
+  "complementary_tools_weapons.configuration.logDirtBlock": "Log Dirt Block",
+  "complementary_tools_weapons.configuration.magicNumberIntroduction": "Magic Number Text",
+  "complementary_tools_weapons.configuration.magicNumber": "Magic Number"
+}
